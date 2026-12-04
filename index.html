@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AC Motors Export Prototype · HS 850152</title>
+<meta name="description" content="Interactive export plan for multi-phase AC motors (HS 850152) from India: edge, market choice, volume, money and market access.">
+<style>
+:root{--navy:#12263F;--teal:#1B6F6A;--saf:#E8892B;--red:#B23A48;--mut:#5B6B7C;--lt:#EEF2F5;--mint:#DDEEEC;--line:#D3DBE3;--card:#fff;--bg:#F7F9FB;--ink:#12263F;--peach:#FBEFE0}
+@media (prefers-color-scheme:dark){:root{--bg:#0E1A2B;--card:#14253B;--ink:#E8EEF4;--mut:#9DB0C3;--lt:#1B3049;--mint:#173C41;--line:#2A4160;--peach:#3A2D1F;--teal:#4FB3AB;--navy:#0B1626}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Calibri,"Segoe UI",system-ui,-apple-system,sans-serif}
+h1,h2,h3{font-family:Cambria,Georgia,serif;line-height:1.15;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header.hero{background:#12263F;color:#fff;padding:44px 0 36px}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#E8892B;font-weight:700}
+.hero h1{font-size:clamp(30px,4.4vw,48px);margin:10px 0 12px;max-width:820px}
+.hero p.lead{max-width:760px;color:#C9D6E3;font-size:18px;margin:0 0 20px}
+.btn{border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;border-radius:8px;padding:9px 16px;font:600 14px inherit;font-family:inherit;cursor:pointer}
+.btn:hover{background:rgba(255,255,255,.12)}
+.plan{margin-top:26px;background:#fff;color:#12263F;border-radius:16px;padding:22px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.plan-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:baseline;margin-bottom:14px}
+.plan-head h2{font-size:22px;color:#12263F}
+.badge{display:inline-block;background:#DDEEEC;color:#1B6F6A;border-radius:99px;padding:3px 12px;font-size:13px;font-weight:700}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kpi{background:#EEF2F5;border-radius:12px;padding:14px}
+.kpi .l{font-size:12px;color:#5B6B7C;text-transform:uppercase;letter-spacing:.06em;font-weight:700}
+.kpi .v{font:700 26px Cambria,Georgia,serif;margin-top:4px;color:#12263F}
+.kpi .s{font-size:12px;color:#5B6B7C}
+.kpi.good .v{color:#1B6F6A}.kpi.warn .v{color:#B23A48}
+nav.steps{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line)}
+nav.steps .wrap{display:flex;gap:6px;overflow-x:auto;padding:8px 20px}
+nav.steps a{white-space:nowrap;text-decoration:none;color:var(--ink);font-weight:600;font-size:14px;padding:7px 12px;border-radius:99px;border:1px solid var(--line)}
+nav.steps a b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--navy);color:#fff;font-size:12px;margin-right:6px}
+nav.steps a.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+nav.steps a.on b{background:#fff;color:var(--teal)}
+section.step{padding:46px 0 10px}
+.step-no{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--saf);color:#12263F;font-weight:800;margin-right:10px}
+.step h2{font-size:clamp(24px,3vw,32px);display:flex;align-items:center}
+.step .q{color:var(--mut);margin:8px 0 22px;max-width:760px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}.grid2.mk{grid-template-columns:320px 1fr}.grid2>*,.grid3>*{min-width:0}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{font-size:19px;margin-bottom:10px}
+.small{font-size:13px;color:var(--mut)}
+.note{background:var(--peach);border-radius:10px;padding:12px 14px;font-size:14px}
+.ok{background:var(--mint);border-radius:10px;padding:12px 14px;font-size:15px}
+.tag{font-size:11px;font-weight:700;border-radius:99px;padding:2px 9px;background:var(--lt);color:var(--mut);vertical-align:middle;margin-left:6px;white-space:nowrap}
+.tag.ext{background:var(--peach);color:#B26A1A}
+.ladder{display:grid;gap:10px}
+.rung{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:center;background:var(--lt);border-radius:10px;padding:12px 14px}
+.rung code{font:700 18px Cambria,serif;color:var(--teal)}
+.rung.last{background:var(--mint);outline:2px solid var(--teal)}
+label.f{display:block;font-size:13px;font-weight:700;color:var(--mut);margin:12px 0 4px}
+input[type=number]{width:100%;font:600 16px inherit;font-family:inherit;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+input[type=range]{width:100%;accent-color:var(--teal)}
+.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}.row b{font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{background:var(--navy);color:#fff;text-align:right;padding:9px 10px;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+th:first-child,td:first-child{text-align:left}th:nth-child(2),td:nth-child(2){text-align:left}
+td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+tbody.r2 td:nth-child(2){text-align:right}tr.sel td{background:var(--mint);font-weight:700}
+tr.click{cursor:pointer}tr.click:hover td{background:var(--lt)}
+.bar{height:8px;border-radius:99px;background:var(--lt);overflow:hidden;min-width:70px}.bar i{display:block;height:100%;background:var(--teal)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:7px 14px;font:600 14px inherit;font-family:inherit;cursor:pointer}
+.chip.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.big{font:700 38px Cambria,Georgia,serif;color:var(--teal);line-height:1.05}
+.big.saf{color:var(--saf)}
+svg text{font-family:Calibri,"Segoe UI",system-ui,sans-serif;fill:var(--ink)}
+.chk{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;background:var(--lt);border-radius:10px;margin-bottom:8px;cursor:pointer}
+.chk input{margin-top:4px;width:18px;height:18px;accent-color:var(--teal)}
+.cmp{display:grid;gap:10px}
+.cmp .r{display:grid;grid-template-columns:140px 1fr 90px;gap:10px;align-items:center;font-size:14px}
+.cmp .t{height:22px;background:var(--lt);border-radius:6px;overflow:hidden}.cmp .t i{display:block;height:100%}
+footer{margin-top:60px;background:var(--navy);color:#C9D6E3;padding:30px 0;font-size:14px}
+footer b{color:#fff}
+@media (max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}.grid2,.grid3,.grid2.mk{grid-template-columns:1fr}.cmp .r{grid-template-columns:100px 1fr 76px}.rung{grid-template-columns:90px 1fr}}
+@media print{nav.steps,.btn{display:none}section.step{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">Trade Analytics · Export Business Model</div>
+  <h1>Multi-phase AC motors: an export plan you can play with</h1>
+  <p class="lead">A working prototype of the six-step export model for HS 850152. Change any number and the plan on this page updates.</p>
+  <button class="btn" id="reset">Reset to base case</button>
+  <div class="plan">
+    <div class="plan-head"><h2>Export plan · India to <span id="pMarket">UAE</span></h2><span class="badge">HS 8501.52 · AC motors, multi-phase, &gt;750 W to ≤75 kW</span></div>
+    <div class="kpis" id="kpis"></div>
+  </div>
+</div></header>
+
+<nav class="steps"><div class="wrap" id="nav">
+  <a href="#product"><b>1</b>Product &amp; code</a><a href="#edge"><b>2</b>Prove the edge</a><a href="#markets"><b>3</b>Pick the market</a><a href="#volume"><b>4</b>How much</a><a href="#money"><b>5</b>Money &amp; risk</a><a href="#access"><b>6</b>Can we get in?</a>
+</div></nav>
+
+<main class="wrap">
+
+<section class="step" id="product">
+  <h2><span class="step-no">1</span>Find the product's address</h2>
+  <p class="q">Every market tariff, statistic and rule hangs on one customs code. Get it right first.</p>
+  <div class="grid2">
+    <div class="card"><h3>From chapter to tariff line</h3>
+      <div class="ladder">
+        <div class="rung"><code>85</code><span>Chapter: electrical machinery and equipment</span></div>
+        <div class="rung"><code>8501</code><span>Heading: electric motors and generators</span></div>
+        <div class="rung"><code>8501.52</code><span>Subheading: AC motors, multi-phase, output above 750 W but not above 75 kW</span></div>
+        <div class="rung last"><code>8-12 digits</code><span>National lines differ by market (below)</span></div>
+      </div>
+    </div>
+    <div class="card"><h3>The same motor, two national lines</h3>
+      <div class="row"><span>USA</span><b>8501.52.40</b></div>
+      <p class="small" style="margin:2px 0 10px">AC motors nesoi, multi-phase, output exceeding 750 W but not exceeding 14.92 kW</p>
+      <div class="row"><span>UAE</span><b>8501.52.10.0000</b></div>
+      <p class="small" style="margin:2px 0 10px">AC motors, multi-phase, output &gt;750 W but ≤75 kW: AC motors, multi-phase for fire pump</p>
+      <div class="note">The UAE line captured in the Market Access Map screenshot is the fire-pump line. Check the line for your own motor before quoting a buyer.</div>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="edge">
+  <h2><span class="step-no">2</span>Do we have an edge?</h2>
+  <p class="q">Two tests: is India's share of this product growing, and who are the rivals we must beat?</p>
+  <div class="grid3" id="edgeStats" style="margin-bottom:20px"></div>
+  <div class="grid2">
+    <div class="card"><h3>India's exports of HS 850152, USD million</h3><div id="chIndia"></div><p class="small">Source: Trade Map, India exports by importer, 2016-2025.</p></div>
+    <div class="card"><h3>World exporters in 2025, USD million</h3><div id="chExp"></div><p class="small">World exports derived from Trade Map importer values plus balances. India ranks <b id="rk"></b> of <span id="nx"></span> exporters.</p></div>
+  </div>
+  <div class="grid2" style="margin-top:20px">
+    <div class="card"><h3>Revealed comparative advantage (RCA)</h3>
+      <p class="small">RCA = India's product share of its own exports ÷ the product's share of world exports. Above 1 means a revealed advantage.</p>
+      <label class="f">India's exports of HS 850152, $ million <span class="tag">Trade Map</span></label><input type="number" id="rcaA" step="any">
+      <label class="f">India's total merchandise exports, $ billion <span class="tag ext">FY2025-26, outside your files</span></label><input type="number" id="rcaB" step="any">
+      <label class="f">World exports of HS 850152, $ million <span class="tag">Trade Map</span></label><input type="number" id="rcaC" step="any">
+      <label class="f">World merchandise exports, $ trillion <span class="tag ext">WTO 2025, outside your files</span></label><input type="number" id="rcaD" step="any">
+      <div class="row" style="margin-top:12px"><span>India's product share of its exports</span><b id="rcaS1"></b></div>
+      <div class="row"><span>Product share of world exports</span><b id="rcaS2"></b></div>
+      <div class="big" id="rcaV" style="margin-top:10px"></div><div id="rcaT" class="small"></div>
+    </div>
+    <div class="card"><h3>Price check and rivals</h3>
+      <div class="row"><span>World average import unit value</span><b id="uvw"></b></div>
+      <div class="row"><span>US average import unit value</span><b id="uvus"></b></div>
+      <p class="small">Trade Map reports quantity in tons for most markets and in units for a few (the USA among them), so unit values compare only within the same unit. India's own export unit value is not in the files supplied.</p>
+      <h3 style="margin-top:14px;font-size:16px">Top 3 rivals by overlap in India's two anchor markets</h3>
+      <div style="overflow-x:auto"><table><thead><tr><th>Rival</th><th>World exports</th><th>World share</th><th>In USA 2025</th><th>In UAE 2024</th></tr></thead><tbody id="rivals" class="r2"></tbody></table></div>
+      <p class="small" style="margin-top:8px">Overlap: rival's share of US and UAE imports, weighted by India's export mix. Japan is a close fourth.</p>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="markets">
+  <h2><span class="step-no">3</span>Score the markets</h2>
+  <p class="q">35 importing markets with at least $50m of 2025 imports are scored on four criteria. Set the weights that matter to you; they rescale to 100%.</p>
+  <div class="grid2 mk">
+    <div class="card"><h3>Your weights</h3><div id="wts"></div>
+      <div class="small" style="margin-top:10px">Each criterion is scaled 0-100: size on a log scale, growth and India share capped at the 95th percentile, unit value ranked within tons or units markets (neutral 50 where no quantity is reported).</div></div>
+    <div class="card"><h3>Ranking <span class="small" id="rankNote">click a row to ship there</span></h3>
+      <div style="overflow-x:auto"><table><thead><tr><th>#</th><th>Market</th><th>Imports $m</th><th>5Y growth</th><th>India share</th><th>Score</th></tr></thead><tbody id="rank"></tbody></table></div>
+      <div style="margin-top:10px"><button class="chip" id="showAll">Show all 35</button></div>
+    </div>
+  </div>
+  <div class="ok" style="margin-top:16px" id="mktVerdict"></div>
+</section>
+
+<section class="step" id="volume">
+  <h2><span class="step-no">4</span>How much can we sell?</h2>
+  <p class="q">Build the number from the factory floor up, then check it against the size of the market.</p>
+  <div class="grid2">
+    <div class="card"><h3>Bottom-up: what we can ship <span class="tag ext">your assumptions</span></h3>
+      <label class="f">Motors per week</label><input type="number" id="upw" min="0">
+      <label class="f">Supply weeks in the year</label><input type="number" id="wks" min="0">
+      <label class="f">Export price per motor, FOB US$</label><input type="number" id="price" min="0">
+      <div class="row" style="margin-top:12px"><span>Motors per year</span><b id="units"></b></div>
+      <div class="big" id="rev" style="margin-top:8px"></div><div class="small">export revenue</div>
+    </div>
+    <div class="card"><h3>Top-down check: what the market can take</h3>
+      <div class="row"><span>Market</span><b id="tdM"></b></div>
+      <div class="row"><span>Its imports in 2025</span><b id="tdI"></b></div>
+      <div class="row"><span>India already ships there</span><b id="tdIn"></b></div>
+      <label class="f">Share of that market a new supplier could win: <span id="shv"></span></label>
+      <input type="range" id="sh" min="0.5" max="15" step="0.5">
+      <div class="row" style="margin-top:8px"><span>Top-down revenue</span><b id="tdR"></b></div>
+      <div class="row"><span>Your plan as a share of the market</span><b id="planSh"></b></div>
+      <div class="row"><span>Your plan vs India's current shipments there</span><b id="vsIn"></b></div>
+      <div class="ok" id="band" style="margin-top:10px"></div>
+      <div class="small" style="margin-top:8px">Reading bands are a planning guide, not market data: under 1% aim higher · 1-5% believable · 5-10% stretch · over 10% cut the plan.</div>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="money">
+  <h2><span class="step-no">5</span>Money and risk</h2>
+  <p class="q">Does a motor earn enough to cover the fixed costs, and what happens when things go wrong?</p>
+  <div class="grid2">
+    <div class="card"><h3>Cost of one motor and the year's fixed costs <span class="tag ext">your assumptions</span></h3>
+      <label class="f">Variable cost per motor, US$</label><input type="number" id="vc" min="0">
+      <h3 style="font-size:16px;margin-top:16px">Fixed costs a year, US$</h3>
+      <div id="fcs"></div>
+      <div class="row" style="margin-top:6px"><span>Total fixed costs</span><b id="fcT"></b></div>
+    </div>
+    <div class="card"><h3>Margin and break-even</h3>
+      <div class="row"><span>Margin per motor</span><b id="mg"></b></div>
+      <div class="row"><span>Break-even volume</span><b id="be"></b></div>
+      <div class="row"><span>Break-even as a share of plan</span><b id="beP"></b></div>
+      <div class="big" id="prof" style="margin-top:10px"></div><div class="small">profit, base case</div>
+      <div id="chStress" style="margin-top:14px"></div>
+      <div id="stressRows"></div>
+    </div>
+  </div>
+</section>
+
+<section class="step" id="access">
+  <h2><span class="step-no">6</span>Can we get in?</h2>
+  <p class="q">Tariffs, trade remedies and rules decide whether the plan survives the border. Pick a market.</p>
+  <div class="chips" id="accChips"></div>
+  <div id="accBody"></div>
+  <div class="grid2" style="margin-top:20px">
+    <div class="card"><h3>Non-tariff measures that matter most <span class="tag ext">typical regime, verify</span></h3>
+      <div class="row"><span><b>TBT</b></span><span style="text-align:right;max-width:75%">Conformity and energy-efficiency approval (UAE MoIAT/ECAS); in the US, the DOE motor efficiency rule (10 CFR 431) plus safety listing</span></div>
+      <div class="row"><span><b>Licensing</b></span><span style="text-align:right;max-width:75%">Importer trade licence and registration, held by the buyer or distributor</span></div>
+      <div class="row"><span><b>Origin and marking</b></span><span style="text-align:right;max-width:75%">Certificate of origin for the preferential rate; nameplate and country-of-origin marking</span></div>
+      <p class="small" style="margin-top:10px">SPS rules do not apply to electric motors. Check the full measure list in MacMap.</p>
+    </div>
+    <div class="card"><h3>Ready for the border: <span id="rdy"></span></h3>
+      <div id="checks"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p><b>Trade Analytics · Export Business Model, Deliverable 2.</b> Built from the Trade Map exports supplied (importing countries 2025, importing economies 2016-2025, India exports by importer, US and UAE imports by exporter) and the Market Access Map screenshots supplied.</p>
+  <p>Outside your files: India's total exports (FY2025-26) and world merchandise exports (WTO 2025) for RCA; US Section 301 duties (USTR notices of July 2026, via Kelley Drye) and the proposed increase (Business Standard, 26 Nov 2026). Price, cost, capacity and fixed-cost inputs are illustrative assumptions to be replaced with producer quotes.</p>
+  <p>Verify every rate in Market Access Map before quoting a buyer.</p>
+</div></footer>
+
+<script>
+const DATA={"years":["2016","2017","2018","2019","2020","2021","2022","2023","2024","2025"],"indiaWorld":[23506,28939,33604,45514,41632,56813,77357,83885,106819,108227],"worldImports":[6473257,7196444,8068681,7601166,7134646,9162300,10586884,10519605,9985444,10423842],"worldExports2025":10997118,"topExporters":[{"c":"Germany","v":2180329},{"c":"China","v":1881144},{"c":"Japan","v":895230},{"c":"Italy","v":676782},{"c":"Mexico","v":629697},{"c":"Czech Republic","v":508290},{"c":"United States of America","v":474566},{"c":"France","v":471795},{"c":"Brazil","v":307599},{"c":"Viet Nam","v":278243}],"indiaExport2025":108237,"nExporters":150,"indiaRank":20,"markets":[{"c":"United States of America","imp":2096448,"g":9.0,"uv":430.5,"uu":"Units","india":27796,"share":1.33,"sSize":100.0,"sGrowth":65.09,"sUv":62.5,"sShare":20.62},{"c":"Germany","imp":1450931,"g":5.0,"uv":10914.2,"uu":"Tons","india":562,"share":0.04,"sSize":89.72,"sGrowth":50.55,"sUv":40.0,"sShare":0.6},{"c":"China","imp":635866,"g":-4.0,"uv":26440.4,"uu":"Tons","india":896,"share":0.14,"sSize":66.68,"sGrowth":17.82,"sUv":100.0,"sShare":2.19},{"c":"Italy","imp":560251,"g":-7.0,"uv":8972.6,"uu":"Tons","india":2265,"share":0.4,"sSize":63.14,"sGrowth":6.91,"sUv":16.0,"sShare":6.29},{"c":"Japan","imp":379363,"g":-1.0,"uv":8177.2,"uu":"Tons","india":661,"share":0.17,"sSize":52.25,"sGrowth":28.73,"sUv":8.0,"sShare":2.71},{"c":"Mexico","imp":361094,"g":13.0,"uv":87.6,"uu":"Units","india":1892,"share":0.52,"sSize":50.87,"sGrowth":79.64,"sUv":37.5,"sShare":8.15},{"c":"Korea, Republic of","imp":293820,"g":1.0,"uv":10149.9,"uu":"Tons","india":343,"share":0.12,"sSize":45.12,"sGrowth":36.0,"sUv":24.0,"sShare":1.82},{"c":"France","imp":291274,"g":1.0,"uv":12914.5,"uu":"Tons","india":1795,"share":0.62,"sSize":44.87,"sGrowth":36.0,"sUv":64.0,"sShare":9.59},{"c":"Spain","imp":277668,"g":6.0,"uv":9541.2,"uu":"Units","india":606,"share":0.22,"sSize":43.54,"sGrowth":54.18,"sUv":100.0,"sShare":3.39},{"c":"Netherlands","imp":275903,"g":7.0,"uv":10623.5,"uu":"Tons","india":291,"share":0.11,"sSize":43.36,"sGrowth":57.82,"sUv":32.0,"sShare":1.64},{"c":"Canada","imp":251853,"g":5.0,"uv":461.2,"uu":"Units","india":103,"share":0.04,"sSize":40.81,"sGrowth":50.55,"sUv":75.0,"sShare":0.64},{"c":"Austria","imp":201116,"g":-4.0,"uv":15506.2,"uu":"Tons","india":53,"share":0.03,"sSize":34.53,"sGrowth":17.82,"sUv":88.0,"sShare":0.41},{"c":"United Kingdom","imp":188291,"g":7.0,"uv":12236.2,"uu":"Tons","india":1395,"share":0.74,"sSize":32.69,"sGrowth":57.82,"sUv":52.0,"sShare":11.52},{"c":"Poland","imp":177461,"g":6.0,"uv":12640.6,"uu":"Tons","india":31,"share":0.02,"sSize":31.03,"sGrowth":54.18,"sUv":56.0,"sShare":0.27},{"c":"Denmark","imp":164793,"g":1.0,"uv":8339.3,"uu":"Tons","india":490,"share":0.3,"sSize":28.96,"sGrowth":36.0,"sUv":12.0,"sShare":4.63},{"c":"T\u00fcrkiye","imp":153895,"g":0.0,"uv":11424.2,"uu":"Tons","india":775,"share":0.5,"sSize":27.05,"sGrowth":32.36,"sUv":44.0,"sShare":7.83},{"c":"Sweden","imp":144032,"g":8.0,"uv":11838.9,"uu":"Tons","india":21,"share":0.01,"sSize":25.2,"sGrowth":61.45,"sUv":48.0,"sShare":0.23},{"c":"Russian Federation","imp":135371,"g":-8.0,"uv":null,"uu":"No quantity","india":310,"share":0.23,"sSize":23.47,"sGrowth":3.27,"sUv":50.0,"sShare":3.56},{"c":"Switzerland","imp":128377,"g":-2.0,"uv":21381.9,"uu":"Tons","india":21,"share":0.02,"sSize":21.99,"sGrowth":25.09,"sUv":96.0,"sShare":0.25},{"c":"Czech Republic","imp":120311,"g":-13.0,"uv":14919.5,"uu":"Tons","india":3,"share":0.0,"sSize":20.18,"sGrowth":0.0,"sUv":72.0,"sShare":0.04},{"c":"Thailand","imp":120303,"g":6.0,"uv":44.4,"uu":"Units","india":464,"share":0.39,"sSize":20.18,"sGrowth":54.18,"sUv":25.0,"sShare":6.0},{"c":"Belgium","imp":113850,"g":1.0,"uv":10574.0,"uu":"Tons","india":33,"share":0.03,"sSize":18.64,"sGrowth":36.0,"sUv":28.0,"sShare":0.45},{"c":"Chinese Taipei","imp":106350,"g":-11.0,"uv":19815.5,"uu":"Tons","india":429,"share":0.4,"sSize":16.73,"sGrowth":0.0,"sUv":92.0,"sShare":6.27},{"c":"Viet Nam","imp":105538,"g":20.0,"uv":15495.2,"uu":"Tons","india":261,"share":0.25,"sSize":16.52,"sGrowth":100.0,"sUv":80.0,"sShare":3.85},{"c":"Australia","imp":101371,"g":9.0,"uv":503.8,"uu":"Units","india":147,"share":0.15,"sSize":15.39,"sGrowth":65.09,"sUv":87.5,"sShare":2.26},{"c":"Slovakia","imp":95680,"g":24.0,"uv":15117.7,"uu":"Tons","india":0,"share":0.0,"sSize":13.78,"sGrowth":100.0,"sUv":76.0,"sShare":0.0},{"c":"Hungary","imp":95080,"g":1.0,"uv":10877.5,"uu":"Tons","india":1355,"share":1.43,"sSize":13.6,"sGrowth":36.0,"sUv":36.0,"sShare":22.17},{"c":"United Arab Emirates","imp":85212,"g":18.0,"uv":null,"uu":"No quantity","india":9499,"share":11.15,"sSize":10.54,"sGrowth":97.82,"sUv":50.0,"sShare":100.0},{"c":"Finland","imp":85200,"g":5.0,"uv":12691.8,"uu":"Tons","india":0,"share":0.0,"sSize":10.54,"sGrowth":50.55,"sUv":60.0,"sShare":0.0},{"c":"Indonesia","imp":75758,"g":6.0,"uv":5223.2,"uu":"Tons","india":955,"share":1.26,"sSize":7.26,"sGrowth":54.18,"sUv":4.0,"sShare":19.61},{"c":"Brazil","imp":75121,"g":6.0,"uv":13636.1,"uu":"Tons","india":1684,"share":2.24,"sSize":7.02,"sGrowth":54.18,"sUv":68.0,"sShare":34.87},{"c":"South Africa","imp":63015,"g":1.0,"uv":310.8,"uu":"Units","india":318,"share":0.5,"sSize":2.11,"sGrowth":36.0,"sUv":50.0,"sShare":7.85},{"c":"Malaysia","imp":59922,"g":3.0,"uv":17.0,"uu":"Units","india":491,"share":0.82,"sSize":0.71,"sGrowth":43.27,"sUv":12.5,"sShare":12.75},{"c":"Saudi Arabia","imp":59086,"g":15.0,"uv":9026.3,"uu":"Tons","india":9139,"share":15.47,"sSize":0.32,"sGrowth":86.91,"sUv":20.0,"sShare":100.0},{"c":"Egypt","imp":58420,"g":4.0,"uv":15496.0,"uu":"Tons","india":2574,"share":4.41,"sSize":0.0,"sGrowth":46.91,"sUv":84.0,"sShare":68.54}],"indiaTo":{"United Arab Emirates":[4181,3370,3961,4360,5433,5116,7416,9005,9404,9499],"United States of America":[1433,1666,1836,3534,6980,11902,14877,20847,22759,27796],"Saudi Arabia":[1274,1477,1890,4051,4140,6237,8366,8567,8973,9139],"Germany":[242,244,489,509,365,289,538,442,990,562],"Egypt":[268,284,561,646,668,705,603,839,2109,2574]},"uaeSup":{"years":["2020","2021","2022","2023","2024"],"world":[43597,46120,67424,87807,87380],"rows":[{"c":"China","v":[6210,8726,15765,20279,19083]},{"c":"Brazil","v":[7650,8557,12137,9680,16240]},{"c":"Germany","v":[5899,6055,8158,13694,12870]},{"c":"Italy","v":[2114,2516,3156,8883,9287]},{"c":"India","v":[6561,5208,5940,10018,9092]},{"c":"United States of America","v":[5838,4206,6466,7146,6641]},{"c":"T\u00fcrkiye","v":[1240,1961,3327,2340,2211]}]},"usSup2025":[{"c":"Mexico","v":617088},{"c":"Japan","v":332531},{"c":"Germany","v":259213},{"c":"China","v":180484},{"c":"Viet Nam","v":124432},{"c":"Brazil","v":124142},{"c":"Italy","v":121309},{"c":"Korea, Republic of","v":36102},{"c":"India","v":32712},{"c":"Hungary","v":31997}],"usWorld2025":2096414,"worldAvgUvTon":10381.2,"nTonMarkets":136};
+const $=id=>document.getElementById(id);
+const fmt=(n,d=0)=>Number(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const usd=n=>(n<0?'-':'')+'$'+fmt(Math.abs(n));
+const usdM=n=>'$'+fmt(n/1000,1)+'m';
+const short=c=>({'United Arab Emirates':'UAE','United States of America':'USA','Viet Nam':'Vietnam','Korea, Republic of':'Korea','Russian Federation':'Russia'}[c]||c);
+const BASE={w:[30,25,15,30],market:'United Arab Emirates',rca:[108.227,441.74,10997.118,26.3],upw:120,wks:46,price:330,sh:2.5,vc:255,fc:[25000,90000,35000,40000,20000],chk:[false,false,false,false,false]};
+let S=JSON.parse(JSON.stringify(BASE));
+const FCN=['Conformity testing and registration','UAE distributor and warehouse','Trade shows','Sales team and travel','Finance and admin'];
+const CHK=['Conformity and energy-efficiency approval started','Importer or distributor signed in the market','Certificate-of-origin process set up (preferential rate)','Nameplate and country-of-origin marking agreed','Tariff and measures verified in Market Access Map'];
+const ACC={
+ 'United Arab Emirates':{line:'8501.52.10.0000 (fire-pump motors)',mfn:5,pref:2.5,prefLabel:'India preference (CEPA)',remedies:'No',ntm:'Count not captured in the screenshot',rivals:[['China',5],['Germany',5]],rivalNote:'Rival rates assumed at the 5% GCC tariff (no UAE trade deal with China or Germany); confirm in MacMap.',india:2.5},
+ 'United States of America':{line:'8501.52.40',mfn:3.7,pref:null,remedies:'Yes (detail is behind the PRO paywall)',ntm:'26 regulatory measures',s301:10,rivals:[['Mexico',0],['Germany',10]],rivalNote:'From the July 2026 Section 301 action: India MFN plus 10%; Mexico exempt when USMCA-compliant; Germany (EU) 10% all-in. A rise to 25% on India has been proposed.',india:13.7}
+};
+DATA.markets.forEach(m=>m.share=m.india/m.imp*100);
+const mk=()=>DATA.markets.find(m=>m.c===S.market)||DATA.markets[0];
+
+/* ---------- charts ---------- */
+function colChart(el,labels,vals,hi){const W=560,H=240,p={l:10,r:10,t:22,b:28},n=vals.length,mx=Math.max(...vals)*1.12,bw=(W-p.l-p.r)/n;
+ let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img">`;
+ vals.forEach((v,i)=>{const h=(H-p.t-p.b)*v/mx,x=p.l+i*bw+bw*.15,y=H-p.b-h;s+=`<rect x="${x}" y="${y}" width="${bw*.7}" height="${h}" rx="3" fill="${i===hi?'#E8892B':'#1B6F6A'}"/><text x="${x+bw*.35}" y="${y-5}" font-size="11" text-anchor="middle">${fmt(v,0)}</text><text x="${x+bw*.35}" y="${H-9}" font-size="11" text-anchor="middle">${labels[i]}</text>`});
+ el.innerHTML=s+'</svg>'}
+function hBars(el,labels,vals,hiIdx,fmtF,colors){const mx=Math.max(...vals.map(Math.abs),1);
+ el.innerHTML='<div class="cmp">'+labels.map((l,i)=>{const neg=vals[i]<0;const c=colors?colors[i]:(i===hiIdx?'#E8892B':'#1B6F6A');return `<div class="r"><span>${l}</span><div class="t"><i style="width:${Math.max(Math.abs(vals[i])/mx*100,1)}%;background:${neg?'#B23A48':c}"></i></div><b style="text-align:right">${fmtF(vals[i])}</b></div>`}).join('')+'</div>'}
+
+/* ---------- static data blocks ---------- */
+function drawEdge(){
+ const iw=DATA.indiaWorld,y=DATA.years;const cagr=(Math.pow(iw[9]/iw[4],1/5)-1)*100;
+ const wExp=DATA.worldExports2025/1000;const shr=DATA.indiaExport2025/DATA.worldExports2025*100;
+ const tiles=[['$'+fmt(iw[9]/1000,1)+'m','India exports in 2025','From $'+fmt(iw[0]/1000,1)+'m in 2016'],[fmt(shr,2)+'%','India share of world exports','of $'+fmt(wExp/1000,1)+'bn'],['#'+DATA.indiaRank,'India\'s world rank','of '+DATA.nExporters+' exporters; India exports grew '+fmt(cagr,0)+'% a year in 2020-25']];
+ $('edgeStats').innerHTML=tiles.map(t=>`<div class="card"><div class="big">${t[0]}</div><div style="font-weight:700;margin-top:6px">${t[1]}</div><div class="small">${t[2]}</div></div>`).join('');
+ colChart($('chIndia'),y,iw.map(v=>v/1000),9);
+ const te=DATA.topExporters.slice(0,8).map(e=>[short(e.c),e.v/1000]);te.push(['India (#'+DATA.indiaRank+')',DATA.indiaExport2025/1000]);
+ hBars($('chExp'),te.map(t=>t[0]),te.map(t=>t[1]),te.length-1,v=>fmt(v,0));
+ $('rk').textContent='#'+DATA.indiaRank;$('nx').textContent=DATA.nExporters;
+ // unit values
+ const tons=DATA.markets.filter(m=>m.uu==='Tons'),us=DATA.markets.find(m=>m.c==='United States of America');
+ $('uvw').textContent='n/a in files';$('uvus').textContent='$'+fmt(us.uv,0)+' per unit';
+ const t=window.__world;$('uvw').textContent='$'+fmt(t,0)+' per ton';
+ // rivals
+ const uae=Object.fromEntries(DATA.uaeSup.rows.map(r=>[r.c,r.v[4]])),usv=Object.fromEntries(DATA.usSup2025.map(r=>[r.c,r.v])),ex=Object.fromEntries(DATA.topExporters.map(r=>[r.c,r.v]));
+ $('rivals').innerHTML=['Mexico','Germany','China'].map(c=>`<tr><td><b>${c}</b></td><td>$${fmt(ex[c]/1000,0)}m</td><td>${fmt(ex[c]/DATA.worldExports2025*100,1)}%</td><td>${fmt((usv[c]||0)/DATA.usWorld2025*100,1)}%</td><td>${fmt((uae[c]||0)/DATA.uaeSup.world[4]*100,1)}%</td></tr>`).join('');
+}
+function rca(){const[a,b,c,d]=S.rca;const s1=a/(b*1000),s2=c/(d*1e6),r=s1/s2;
+ $('rcaS1').textContent=fmt(s1*100,3)+'%';$('rcaS2').textContent=fmt(s2*100,3)+'%';$('rcaV').textContent='RCA '+fmt(r,2);
+ $('rcaT').textContent=r>=1?'India has a revealed advantage in this product.':'Below 1: no revealed advantage yet. India is a fast-growing challenger, so the winning market must favour India on tariff and proximity.'; return r}
+
+/* ---------- markets ---------- */
+function scores(){const w=S.w,sm=w.reduce((a,b)=>a+b,0)||1;return DATA.markets.map(m=>({...m,score:(m.sSize*w[0]+m.sGrowth*w[1]+m.sUv*w[2]+m.sShare*w[3])/sm})).sort((a,b)=>b.score-a.score)}
+let showAll=false;
+function drawMarkets(){
+ const names=['Market size','5-year growth','Unit value','India\'s share'],sm=S.w.reduce((a,b)=>a+b,0)||1;
+ $('wts').innerHTML=names.map((n,i)=>`<label class="f">${n}: <span>${fmt(S.w[i]/sm*100,0)}%</span></label><input type="range" min="0" max="100" value="${S.w[i]}" data-i="${i}">`).join('');
+ $('wts').querySelectorAll('input').forEach(e=>e.oninput=()=>{S.w[+e.dataset.i]=+e.value;update()});
+ const r=scores(),list=showAll?r:r.slice(0,10);
+ $('rank').innerHTML=list.map((m,i)=>`<tr class="click ${m.c===S.market?'sel':''}" data-c="${m.c}"><td>${i+1}</td><td>${short(m.c)}</td><td>${fmt(m.imp/1000,0)}</td><td>${fmt(m.g,0)}%</td><td>${fmt(m.share,1)}%</td><td><div style="display:flex;align-items:center;gap:8px;justify-content:flex-end"><div class="bar" style="width:70px"><i style="width:${m.score}%"></i></div><b>${fmt(m.score,1)}</b></div></td></tr>`).join('');
+ $('rank').querySelectorAll('tr').forEach(t=>t.onclick=()=>{S.market=t.dataset.c;update()});
+ $('showAll').textContent=showAll?'Show top 10':'Show all 35';
+ const top=r[0],sel=r.findIndex(m=>m.c===S.market)+1;
+ $('mktVerdict').innerHTML=`Top of your scorecard: <b>${short(top.c)}</b> (${fmt(top.score,1)}). Shipping to <b>${short(S.market)}</b>, ranked #${sel}. ${S.market==='United Arab Emirates'?'The UAE tops the base weights and 4 of 5 alternative weight sets in the deck; India also gets the lowest tariff there.':''}`;
+}
+
+/* ---------- volume & money ---------- */
+function calc(){const units=S.upw*S.wks,rev=units*S.price,fc=S.fc.reduce((a,b)=>a+b,0),mg=S.price-S.vc,profit=units*mg-fc;
+ const pr=(u,p,c)=>u*(p-c)-fc;
+ const st=[['Base case',profit],['Cost +10%',pr(units,S.price,S.vc*1.1)],['Volume -30%',pr(units*.7,S.price,S.vc)],['Price -10%',pr(units,S.price*.9,S.vc)],['Price -10% and volume -30%',pr(units*.7,S.price*.9,S.vc)]];
+ return{units,rev,fc,mg,profit,be:mg>0?fc/mg:Infinity,st}}
+function drawVol(c){const m=mk(),imp=m.imp/1000;
+ $('units').textContent=fmt(c.units);$('rev').textContent=usd(c.rev);
+ $('tdM').textContent=short(S.market);$('tdI').textContent='$'+fmt(imp,1)+'m';$('tdIn').textContent='$'+fmt(m.india/1000,1)+'m ('+fmt(m.share,1)+'% of imports)';
+ $('shv').textContent=fmt(S.sh,1)+'%';$('tdR').textContent='$'+fmt(imp*S.sh/100,2)+'m';
+ const p=c.rev/1e6/imp*100;$('planSh').textContent=fmt(p,1)+'%';$('vsIn').textContent=fmt(c.rev/1000/Math.max(m.india,1)*100,0)+'%';
+ let t,cl;if(p<1){t='Under 1% of the market: there is room to aim higher.'}else if(p<=5){t='Ambitious but believable for a new supplier.'}else if(p<=10){t='A stretch: it needs a strong distributor and a price edge.'}else{t='Over 10% of the market: cut the plan or widen to more markets.'}
+ $('band').textContent=t;
+ const d=c.rev/1e6*100/imp; $('band').title='plan = '+fmt(d,1)+'% of imports';
+}
+function drawMoney(c){
+ $('fcT').textContent=usd(c.fc);$('mg').textContent=usd(c.mg)+' ('+fmt(S.price?c.mg/S.price*100:0,0)+'%)';
+ $('be').textContent=isFinite(c.be)?fmt(c.be)+' motors':'no break-even';$('beP').textContent=isFinite(c.be)&&c.units?fmt(c.be/c.units*100,0)+'%':'n/a';
+ $('prof').textContent=usd(c.profit);$('prof').style.color=c.profit<0?'#B23A48':'';
+ hBars($('chStress'),c.st.map(s=>s[0]),c.st.map(s=>s[1]/1000),-1,v=>(v<0?'-':'')+'$'+fmt(Math.abs(v),0)+'k');
+ $('stressRows').innerHTML='<p class="small" style="margin-top:10px">Profit under each shock, US$ thousand. Shocks: cost up 10%, volume down 30%, price down 10%, and the last two together.</p>';
+}
+
+/* ---------- access ---------- */
+function drawAccess(){
+ const five=['United Arab Emirates','United States of America','Saudi Arabia','Germany','Egypt'];
+ const sel=ACC[S.market]?S.market:null;
+ $('accChips').innerHTML=five.map(c=>`<button class="chip ${c===S.market?'on':''}" data-c="${c}">${short(c)}</button>`).join('');
+ $('accChips').querySelectorAll('button').forEach(b=>b.onclick=()=>{S.market=b.dataset.c;update()});
+ if(!sel){$('accBody').innerHTML=`<div class="note">Tariff and measure data for <b>${short(S.market)}</b> was not captured in the Market Access Map screenshots supplied. Pull the India rate, trade remedies and measures for HS 850152 from MacMap before using this market.</div>`;return}
+ const a=ACC[sel],fob=S.price;
+ const rows=[['India',a.india,'#1B6F6A'],...a.rivals.map(r=>[r[0],r[1],'#6B7A8C'])];
+ const cost=rows.map(r=>fob*(1+r[1]/100));
+ const kp=[['India duty',fmt(a.india,1)+'%'+(a.s301?' ('+a.mfn+'% MFN + '+a.s301+'% Section 301)':' (MFN '+a.mfn+'%, preference '+a.pref+'%)')],['Trade remedies',a.remedies],['Regulatory measures',a.ntm],['Tariff line',a.line]];
+ const sup=sel==='United Arab Emirates'?DATA.uaeSup.rows.map(r=>[short(r.c),r.v[4]/1000]):DATA.usSup2025.map(r=>[short(r.c),r.v/1000]);
+ const yrTxt=sel==='United Arab Emirates'?'2024':'2025';const tot=sel==='United Arab Emirates'?DATA.uaeSup.world[4]/1000:DATA.usWorld2025/1000;
+ $('accBody').innerHTML=`<div class="grid2"><div class="card"><h3>Tariff position of India and two rivals</h3>${kp.map(k=>`<div class="row"><span>${k[0]}</span><b style="text-align:right;max-width:65%">${k[1]}</b></div>`).join('')}
+ <h3 style="font-size:16px;margin-top:16px">Duty-paid cost of a $${fmt(fob)} motor, same FOB price</h3><div id="dp"></div><p class="small" style="margin-top:8px">Illustration on the FOB price only; real customs value adds freight and insurance. ${a.rivalNote}</p></div>
+ <div class="card"><h3>Who supplies ${short(sel)} today (${yrTxt}, $ million)</h3><div id="sup"></div><p class="small">Total imports $${fmt(tot,1)}m. Source: Trade Map imports by exporter.</p>
+ <div class="${sel==='United Arab Emirates'?'ok':'note'}" style="margin-top:10px">${sel==='United Arab Emirates'?'India is the #5 supplier with a 10.4% share and the lowest tariff of any supplier: 2.5% against 5%, with no trade remedies.':'India is the #9 supplier with about 1.6% of US imports, and pays the highest duty of the three exporters shown (13.7%).'}</div></div></div>`;
+ hBars($('dp'),rows.map(r=>r[0]+' ('+fmt(r[1],1)+'%)'),cost,0,v=>'$'+fmt(v,2));
+ hBars($('sup'),sup.map(s=>s[0]),sup.map(s=>s[1]),sup.findIndex(s=>s[0]==='India'),v=>fmt(v,1));
+}
+function drawChecks(){
+ $('checks').innerHTML=CHK.map((t,i)=>`<label class="chk"><input type="checkbox" data-i="${i}" ${S.chk[i]?'checked':''}><span>${t}</span></label>`).join('');
+ $('checks').querySelectorAll('input').forEach(e=>e.onchange=()=>{S.chk[+e.dataset.i]=e.checked;update()});
+}
+
+/* ---------- summary ---------- */
+function drawKpis(c,r){const m=mk();const done=S.chk.filter(Boolean).length;
+ $('pMarket').textContent=short(S.market);
+ const k=[['Ship to',short(S.market),'$'+fmt(m.imp/1000,0)+'m of imports in 2025',''],['Edge (RCA)',fmt(r,2),'India share of world exports '+fmt(DATA.indiaExport2025/DATA.worldExports2025*100,2)+'%',r<1?'warn':'good'],['Motors this year',fmt(c.units),usd(S.price)+' FOB each',''],['Export revenue',usd(c.rev),fmt(c.rev/1e6/(m.imp/1000)*100,1)+'% of market imports',''],['Profit, base case',usd(c.profit),'margin '+usd(c.mg)+' a motor',c.profit<0?'warn':'good'],['Break-even',isFinite(c.be)?fmt(c.be)+' motors':'none',isFinite(c.be)&&c.units?fmt(c.be/c.units*100,0)+'% of plan':'',''],['Worst-case profit',usd(c.st[4][1]),'price -10% and volume -30%',c.st[4][1]<0?'warn':'good'],['Ready for the border',done+' of '+CHK.length,fmt(done/CHK.length*100,0)+'% of steps done',done?'good':'warn']];
+ $('kpis').innerHTML=k.map(x=>`<div class="kpi ${x[3]}"><div class="l">${x[0]}</div><div class="v">${x[1]}</div><div class="s">${x[2]}</div></div>`).join('');
+ $('rdy').textContent=fmt(done/CHK.length*100,0)+'%';
+}
+
+/* ---------- wiring ---------- */
+function bind(){
+ const num=(id,get,set)=>{const e=$(id);e.oninput=()=>{const v=parseFloat(e.value);set(isNaN(v)?0:v);update(id)}};
+ ['rcaA','rcaB','rcaC','rcaD'].forEach((id,i)=>num(id,null,v=>S.rca[i]=v));
+ num('upw',null,v=>S.upw=v);num('wks',null,v=>S.wks=v);num('price',null,v=>S.price=v);num('vc',null,v=>S.vc=v);
+ $('sh').oninput=()=>{S.sh=parseFloat($('sh').value);update('sh')};
+ $('fcs').innerHTML=FCN.map((n,i)=>`<label class="f">${n}</label><input type="number" id="fc${i}" min="0">`).join('');
+ FCN.forEach((n,i)=>{$('fc'+i).oninput=()=>{const v=parseFloat($('fc'+i).value);S.fc[i]=isNaN(v)?0:v;update('fc'+i)}});
+ $('showAll').onclick=()=>{showAll=!showAll;drawMarkets()};
+ $('reset').onclick=()=>{S=JSON.parse(JSON.stringify(BASE));fill();update()};
+}
+function fill(){['rcaA','rcaB','rcaC','rcaD'].forEach((id,i)=>$(id).value=S.rca[i]);$('upw').value=S.upw;$('wks').value=S.wks;$('price').value=S.price;$('vc').value=S.vc;$('sh').value=S.sh;S.fc.forEach((v,i)=>$('fc'+i).value=v)}
+function update(){const r=rca(),c=calc();drawMarkets();drawVol(c);drawMoney(c);drawAccess();drawChecks();drawKpis(c,r)}
+(function init(){
+ const t=DATA.markets.filter(m=>m.uu==='Tons');window.__world=0;
+ bind();fill();
+ // world average unit value is recomputed from the supplied file in build step
+ window.__world=DATA.worldAvgUvTon;
+ drawEdge();update();
+ const links=[...document.querySelectorAll('#nav a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+ const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id))}})},{rootMargin:'-30% 0px -60% 0px'});
+ secs.forEach(s=>io.observe(s));
+})();
+</script>
+</body>
+</html>
